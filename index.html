@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jakarta Fried Chicken — Jagonya Ayam Krispi Cilacap</title>
+  <meta name="description" content="Jakarta Fried Chicken, sensasi renyah asli ibu kota. Ayam krispi premium 100% halal dengan bumbu khas. Tersedia di 5 cabang di Cilacap. Pesan sekarang!"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" type="image/png" href="images/logo2.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#" class="nav-logo">
+      <span class="logo-icon"> <img src="images/logo.jpg" alt="Jakarta Fried Chicken Logo"/> </span>
+      <span>JFC</span>
+    </a>
+    <div class="nav-links">
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#menu">Menu</a>
+      <a href="#cabang">Cabang</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#katering">Katering</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#pesan" class="btn btn-secondary btn-sm">Pesan Sekarang</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+  <a href="#keunggulan">Keunggulan</a>
+  <a href="#menu">Menu</a>
+  <a href="#cabang">Cabang</a>
+  <a href="#testimoni">Testimoni</a>
+  <a href="#katering">Katering</a>
+  <a href="#pesan" class="btn btn-secondary">Pesan Sekarang</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="images/hero-chicken.png" alt="Jakarta Fried Chicken hero"/>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        #1 Ayam Krispi di Cilacap
+      </div>
+      <h1 class="hero-title">
+        Sensasi Renyah Asli Ibu Kota: <span class="highlight">Jakarta Fried Chicken</span>, Jagonya Ayam Krispi!
+      </h1>
+      <p class="hero-sub">
+        Nikmati kelezatan ayam goreng krispi dengan bumbu rahasia khas Jakarta. 100% ayam segar halal, dimasak sempurna untuk kenikmatan tiada tara.
+      </p>
+      <div class="hero-actions">
+        <a href="#pesan" class="btn btn-primary" id="cta-hero-pesan">
+          🛒 Pesan Sekarang
+        </a>
+        <a href="#menu" class="btn btn-ghost" id="cta-hero-menu">
+          📋 Lihat Menu
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="num" data-count="5" data-suffix="+">0</div>
+          <div class="lbl">Cabang</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num" data-count="50000" data-suffix="+">0</div>
+          <div class="lbl">Porsi Terjual</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num" data-count="4" data-suffix=".9★">0</div>
+          <div class="lbl">Rating</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="images/chicken-drumstick.png" alt="Ayam krispi Jakarta Fried Chicken"/>
+      <div class="badge-float top-right">
+        🔥 <span>Best Seller!</span>
+      </div>
+      <div class="badge-float bottom-left">
+        ⭐ <span>100% Halal</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KEUNGGULAN ===== -->
+<section class="advantages" id="keunggulan">
+  <div class="container">
+    <div class="section-label reveal"><span class="dot"></span>Mengapa Kami?</div>
+    <h2 class="section-title reveal">Keunggulan <span style="color:var(--red-primary)">Jakarta Fried Chicken</span></h2>
+    <p class="section-subtitle reveal" style="margin:0 auto">Kami berkomitmen menghadirkan ayam krispi terbaik dengan standar kualitas tinggi.</p>
+    <div class="adv-grid">
+      <div class="adv-card reveal">
+        <div class="adv-icon"><img src="images/ayamipul.png" alt="Icon Ayam Segar"/></div>
+        <h3>100% Ayam Segar</h3>
+        <p>Dipilih langsung dari peternakan terpercaya. Tanpa bahan pengawet, selalu segar setiap hari.</p>
+      </div>
+      <div class="adv-card reveal">
+        <div class="adv-icon"><img src="images/halalrm.png" alt="Icon Halal"/></div>
+        <h3>Terjamin Halal</h3>
+        <p>Semua bahan baku dan proses produksi dijamin halal sesuai standar yang berlaku.</p>
+      </div>
+      <div class="adv-card reveal">
+        <div class="adv-icon"><img src="images/srm.png" alt="Icon Bumbu Pedas"/></div>
+        <h3>Bumbu Rahasia Khas</h3>
+        <p>Racikan bumbu spesial warisan resep asli Jakarta yang tidak bisa ditemukan di tempat lain.</p>
+      </div>
+      <div class="adv-card reveal">
+        <div class="adv-icon"><img src="images/kuarm.png" alt="Icon Kualitas Premium"/></div>
+        <h3>Kualitas Premium</h3>
+        <p>Proses memasak menggunakan minyak berkualitas tinggi dengan suhu yang dikontrol sempurna.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="menu" id="menu">
+  <div class="container">
+    <div class="top">
+      <div>
+        <div class="section-label reveal"><span class="dot"></span>Menu Favorit</div>
+        <h2 class="section-title reveal">Pilihan Menu <span style="color:var(--red-primary)">Terlaris</span></h2>
+      </div>
+      <a href="#pesan" class="btn btn-primary btn-sm reveal">Lihat Semua Menu →</a>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card reveal">
+        <div class="img-wrap">
+          <img src="images/hero-chicken.png" alt="Paket Hemat JFC"/>
+          <span class="tag">🔥 Best Seller</span>
+        </div>
+        <div class="info">
+          <h3>Paket Hemat JFC</h3>
+          <p>2 potong ayam krispi + nasi + teh manis</p>
+          <div class="price-row">
+            <span class="price">Rp 25.000</span>
+            <a href="#pesan" class="btn btn-primary btn-sm">Pesan</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal">
+        <div class="img-wrap">
+          <img src="images/chicken-wings.png" alt="Sayap Krispi Spesial"/>
+          <span class="tag">Baru!</span>
+        </div>
+        <div class="info">
+          <h3>Sayap Krispi Spesial</h3>
+          <p>6 pcs sayap krispi dengan saus pedas manis</p>
+          <div class="price-row">
+            <span class="price">Rp 22.000</span>
+            <a href="#pesan" class="btn btn-primary btn-sm">Pesan</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal">
+        <div class="img-wrap">
+          <img src="images/menu-spread.png" alt="Paket Keluarga"/>
+          <span class="tag">Hemat!</span>
+        </div>
+        <div class="info">
+          <h3>Paket Keluarga</h3>
+          <p>8 potong ayam + 4 nasi + 4 teh + sambal</p>
+          <div class="price-row">
+            <span class="price">Rp 89.000</span>
+            <a href="#pesan" class="btn btn-primary btn-sm">Pesan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CABANG ===== -->
+<section class="locations" id="cabang">
+  <div class="container">
+    <div class="section-label reveal"><span class="dot"></span>Cabang Kami</div>
+    <h2 class="section-title reveal" style="color:var(--white)">Temukan Cabang <span style="color:var(--yellow-primary)">Terdekat</span></h2>
+    <p class="section-subtitle reveal">Sudah hadir di 5 lokasi strategis di Cilacap. Kunjungi cabang terdekat Anda!</p>
+    <div class="loc-grid">
+      <!-- Cabang 1 -->
+      <div class="loc-card reveal">
+        <div class="loc-header">
+          <div class="loc-pin">📍</div>
+          <div class="loc-name">Pasar Sidodadi Cilacap</div>
+        </div>
+        <div class="loc-addr">Area Pasar Sidodadi, Cilacap Tengah, Kab. Cilacap</div>
+        <div class="loc-actions">
+          <a href="https://maps.google.com/?q=Pasar+Sidodadi+Cilacap" target="_blank" class="btn btn-outline btn-sm">📍 Lihat Lokasi</a>
+          <a href="#pesan" class="btn btn-secondary btn-sm">🛒 Pesan</a>
+        </div>
+      </div>
+      <!-- Cabang 2 -->
+      <div class="loc-card reveal">
+        <div class="loc-header">
+          <div class="loc-pin">📍</div>
+          <div class="loc-name">Jl. MT Haryono Cilacap</div>
+        </div>
+        <div class="loc-addr">Jalan MT Haryono, Cilacap Tengah, Kab. Cilacap</div>
+        <div class="loc-actions">
+          <a href="https://maps.google.com/?q=Jl+MT+Haryono+Cilacap" target="_blank" class="btn btn-outline btn-sm">📍 Lihat Lokasi</a>
+          <a href="#pesan" class="btn btn-secondary btn-sm">🛒 Pesan</a>
+        </div>
+      </div>
+      <!-- Cabang 3 -->
+      <div class="loc-card reveal">
+        <div class="loc-header">
+          <div class="loc-pin">📍</div>
+          <div class="loc-name">Jl. Lingkar Selatan Cilacap</div>
+        </div>
+        <div class="loc-addr">Jalan Lingkar Selatan, Cilacap Selatan, Kab. Cilacap</div>
+        <div class="loc-actions">
+          <a href="https://maps.google.com/?q=Jl+Lingkar+Selatan+Cilacap" target="_blank" class="btn btn-outline btn-sm">📍 Lihat Lokasi</a>
+          <a href="#pesan" class="btn btn-secondary btn-sm">🛒 Pesan</a>
+        </div>
+      </div>
+      <!-- Cabang 4 -->
+      <div class="loc-card reveal">
+        <div class="loc-header">
+          <div class="loc-pin">📍</div>
+          <div class="loc-name">Jl. Kalimantan Cilacap</div>
+        </div>
+        <div class="loc-addr">Jalan Kalimantan, Cilacap Utara, Kab. Cilacap</div>
+        <div class="loc-actions">
+          <a href="https://maps.google.com/?q=Jl+Kalimantan+Cilacap" target="_blank" class="btn btn-outline btn-sm">📍 Lihat Lokasi</a>
+          <a href="#pesan" class="btn btn-secondary btn-sm">🛒 Pesan</a>
+        </div>
+      </div>
+      <!-- Cabang 5 -->
+      <div class="loc-card reveal">
+        <div class="loc-header">
+          <div class="loc-pin">📍</div>
+          <div class="loc-name">Jl. Ahmad Yani Cilacap</div>
+        </div>
+        <div class="loc-addr">Jalan Ahmad Yani, Cilacap Tengah, Kab. Cilacap</div>
+        <div class="loc-actions">
+          <a href="https://maps.google.com/?q=Jl+Ahmad+Yani+Cilacap" target="_blank" class="btn btn-outline btn-sm">📍 Lihat Lokasi</a>
+          <a href="#pesan" class="btn btn-secondary btn-sm">🛒 Pesan</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONI ===== -->
+<section class="testimonials" id="testimoni">
+  <div class="container">
+    <div class="section-label reveal"><span class="dot"></span>Testimoni</div>
+    <h2 class="section-title reveal">Apa Kata <span style="color:var(--red-primary)">Pelanggan Kami?</span></h2>
+    <p class="section-subtitle reveal" style="margin:0 auto">Ribuan pelanggan puas dengan kelezatan Jakarta Fried Chicken.</p>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Ayamnya beneran krispi banget, bumbunya meresap sampai ke dalam. Anak-anak suka semua! Pasti balik lagi."</p>
+        <div class="author">
+          <div class="avatar">S</div>
+          <div class="author-info">
+            <div class="name">Siti Nurhaliza</div>
+            <div class="role">Pelanggan Setia, Cilacap</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Porsinya besar, harganya terjangkau. Paket keluarganya worth it banget buat makan bareng di rumah."</p>
+        <div class="author">
+          <div class="avatar">A</div>
+          <div class="author-info">
+            <div class="name">Ahmad Fauzi</div>
+            <div class="role">Food Blogger, Cilacap</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Sering pesan buat acara kantor. Pelayanan cepat, ayamnya selalu fresh dan krispi. Top markotop!"</p>
+        <div class="author">
+          <div class="avatar">R</div>
+          <div class="author-info">
+            <div class="name">Rina Dewi</div>
+            <div class="role">Event Organizer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO SECTION ===== -->
+<section class="video-section" id="video">
+  <div class="container">
+    <div class="section-label reveal"><span class="dot"></span>Proses Kami</div>
+    <h2 class="section-title reveal">Lihat Cara Kami <span style="color:var(--red-primary)">Memasak</span></h2>
+    <p class="section-subtitle reveal" style="margin:0 auto">Kebersihan dan kualitas adalah prioritas utama kami. Lihat langsung prosesnya!</p>
+    <div class="video-wrapper reveal">
+      <div class="video-container">
+        <video autoplay muted loop playsinline>
+            <source src="Images/masak.mp4" type="video/mp4">
+        </video>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KATERING ===== -->
+<section class="catering" id="katering">
+  <div class="container">
+    <div class="catering-content">
+      <div class="section-label reveal"><span class="dot"></span>Layanan Katering</div>
+      <h2 class="section-title reveal">Pesan Dalam Jumlah Besar untuk <span style="color:var(--yellow-primary)">Acara Anda</span></h2>
+      <p class="reveal">Butuh ayam krispi untuk acara ulang tahun, arisan, rapat kantor, atau hajatan? Kami siap melayani pesanan katering dalam jumlah besar dengan harga spesial!</p>
+      <ul class="catering-features reveal">
+        <li><span class="check">✓</span> Minimal order 50 porsi</li>
+        <li><span class="check">✓</span> Gratis ongkir area Cilacap</li>
+        <li><span class="check">✓</span> Packaging eksklusif untuk acara</li>
+        <li><span class="check">✓</span> Konsultasi menu gratis</li>
+      </ul>
+      <a href="https://wa.me/+6281555666829?text=Halo%20JFC,%20saya%20mau%20pesan%20katering" target="_blank" class="btn btn-secondary reveal" id="cta-katering">
+        📞 Hubungi untuk Katering
+      </a>
+    </div>
+    <div class="catering-img reveal">
+      <img src="images/menu-spread.png" alt="Katering Jakarta Fried Chicken"/>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="final-cta" id="pesan">
+  <div class="container">
+    <div class="section-label reveal"><span class="dot"></span>Tunggu Apa Lagi?</div>
+    <h2 class="section-title reveal">Lapar? Pesan <span style="color:var(--yellow-primary)">Sekarang Juga!</span></h2>
+    <p class="section-subtitle reveal">Nikmati sensasi renyah Jakarta Fried Chicken. Pesan via ShopeeFood atau langsung datang ke cabang terdekat.</p>
+    <div class="actions reveal">
+      <a href="https://shopeefood.co.id" target="_blank" class="btn btn-primary" id="cta-final-shopee">🛒 Pesan via ShopeeFood</a>
+      <a href="https://wa.me/+6281555666829?text=Halo%20JFC,%20saya%20mau%20pesan" target="_blank" class="btn btn-secondary" id="cta-final-wa">💬 Chat WhatsApp</a>
+      <a href="#cabang" class="btn btn-outline" id="cta-final-cabang">📍 Cari Cabang Terdekat</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo" style="color:var(--white)">
+          <span class="logo-icon"><img src="images/logo2.png" alt="Chef rooster mascot wearing chef hat and holding crispy fried chicken on orange background with JFC logo and Jakarta Fried Chicken text"></span>
+          <span>Jakarta Fried Chicken</span>
+        </a>
+        <p>Sensasi renyah asli ibu kota. Ayam krispi premium 100% halal dengan bumbu khas Jakarta. Tersedia di 5 cabang strategis di Cilacap.</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#menu">Paket Hemat</a></li>
+          <li><a href="#menu">Sayap Krispi</a></li>
+          <li><a href="#menu">Paket Keluarga</a></li>
+          <li><a href="#menu">Minuman</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Informasi</h4>
+        <ul>
+          <li><a href="#keunggulan">Tentang Kami</a></li>
+          <li><a href="#cabang">Cabang</a></li>
+          <li><a href="#katering">Katering</a></li>
+          <li><a href="#testimoni">Testimoni</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="tel:+6281555666829">+62 815-556-66829</a></li>
+          <li><a href="mailto:anitanitha1983@gmail.com">anitanitha1983@gmail.com</a></li>
+          <li><a href="#">Cilacap, Jawa Tengah</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+    <p>&copy; 2026 Jakarta Fried Chicken. Developed by <strong style="color: aqua;">FabioGanteng</strong></p>
+
+    <div class="footer-socials">
+        <a href="https://www.instagram.com/jakartafriedchicken__dicilacap/" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@jakartafriedchicken.clp" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
+        <a href="https://web.facebook.com/jakartafriedchicken/" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+    </div>
+</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
